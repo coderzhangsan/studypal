@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhangmenghui.github.io/my-website/sitemap.xml

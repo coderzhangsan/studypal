@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/studypal/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>个人品牌站 - 张三 | 全栈开发工程师</title>
+    <meta name="description" content="张三的个人品牌站，全栈开发工程师。热爱构建优雅的数字体验，专注于 React、TypeScript 与全栈技术。" />
+    <meta name="robots" content="index, follow" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="个人品牌站 - 张三 | 全栈开发工程师" />
+    <meta property="og:description" content="张三的个人品牌站，全栈开发工程师。热爱构建优雅的数字体验。" />
+    <meta property="og:image" content="https://zhangmenghui.github.io/my-website/og-image.svg" />
+    <meta property="og:url" content="https://zhangmenghui.github.io/my-website/" />
+    <meta property="og:type" content="website" />
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "张三",
+      "jobTitle": "全栈开发工程师",
+      "url": "https://zhangmenghui.github.io/my-website/",
+      "sameAs": []
+    }
+    </script>
+    <script>
+      // FOUC 防护：在 React 渲染前设置主题 class
+      (function() {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/studypal/assets/index-Dl2VKPeU.js"></script>
+    <link rel="stylesheet" crossorigin href="/studypal/assets/index-BqRTWVqx.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <rect width="600" height="340" fill="#20"/>
+  <rect x="200" y="130" width="200" height="80" rx="12" fill="#40"/>
+  <text x="300" y="178" text-anchor="middle" fill="#" font-family="system-ui" font-size="18" font-weight="600">Project 1</text>
+</svg>
